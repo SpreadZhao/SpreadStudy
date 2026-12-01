@@ -257,6 +257,8 @@ class Solution {
     // https://leetcode.cn/problems/reverse-nodes-in-k-group/description/
     static ListNode *reverseKGroup(ListNode *head, int k);
     static vector<string> hanoi(int n);
+    // https://leetcode.cn/problems/coin-change/description/
+    static int coinChange(vector<int> &coins, int amount);
 };
 
 #endif  // LEETCODECPP_SOLUTION_H

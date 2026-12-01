@@ -412,6 +412,20 @@ void Hanoi() {
     }
 }
 
+void CoinChange() {
+    vector<int> coins1 = {1, 2, 5};
+    cout << Solution::coinChange(coins1, 11) << endl;  // expected: 3
+
+    vector<int> coins2 = {2};
+    cout << Solution::coinChange(coins2, 3) << endl;   // expected: -1
+
+    vector<int> coins3 = {1};
+    cout << Solution::coinChange(coins3, 0) << endl;   // expected: 0
+
+    vector<int> coins4 = {2, 3, 5};
+    cout << Solution::coinChange(coins4, 6) << endl;   // expected: 2
+}
+
 int main() {
     // AddBinary();
     //    AccountsMerge();
@@ -464,6 +478,7 @@ int main() {
     // SwapNodes();
     // ReverseEven();
     // ReverseKGroup();
-    Hanoi();
+    // Hanoi();
+    CoinChange();
     return 0;
 }

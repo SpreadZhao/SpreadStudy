@@ -2427,3 +2427,22 @@ vector<string> Solution::hanoi(int n) {
     // TODO: move n disks from A to C, using B as the helper pillar.
     return steps;
 }
+
+int Solution::coinChange(vector<int> &coins, int amount) {
+    vector<int> dp(amount + 1);
+    dp[0] = 0;
+    for (int i = 1; i <= amount; i++) {
+        int min_coins = amount + 1;
+        for (int coin : coins) {
+            if (coin <= i) {
+                min_coins = std::min(min_coins, dp[i - coin] + 1);
+            }
+        }
+        dp[i] = min_coins;
+    }
+    if (dp[amount] == amount + 1) {
+        return -1;
+    } else {
+        return dp[amount];
+    }
+}
